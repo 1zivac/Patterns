@@ -1,0 +1,28 @@
+# Maven / Java
+backend/target/
+*.class
+*.log
+*.war
+*.jar
+
+# Node
+frontend/node_modules/
+frontend/build/
+frontend/dist/
+frontend/out/
+frontend/.env
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+
+# Docker and compose
+docker-compose.yml
+**/Dockerfile
+
+# IDE and system files
+.vscode/
+.idea/
+*.iml
+*.ipr
+*.iws
+.DS_Store
